@@ -10,3 +10,9 @@ logs
 *.log
 _build
 target
+
+# 运行时生成：数据库与报告产物（剧本数据 data/scenarios 需保留）
+data/yindun.db
+data/reports/*.pdf
+data/reports/*.png
+
